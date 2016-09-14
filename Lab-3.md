@@ -1,4 +1,4 @@
-# Lab Assignments 3
+# Lab Assignment 3
 * [Description](#description)
 * [Software Prototyping](#software-prototyping)
 * [Screenshots](#screenshots)
