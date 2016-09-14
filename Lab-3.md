@@ -30,6 +30,10 @@ Based on your current location, you will get result of nearby movies theaters. C
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-3/Documentation/HomePage_V3.png" width="600">
 
+## Code Validation
+I used JSLint to check the quality of my code
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-3/Documentation/JSLint_WebStorm.png" width="600">
 
 ## References:
 http://www.ibm.com/watson/developercloud/alchemy-language/api/v1/
