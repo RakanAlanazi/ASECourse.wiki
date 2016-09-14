@@ -1,4 +1,12 @@
 # Lab Assignments 3
+* [Description](#description)
+* [Software Prototyping](#software-prototyping)
+* [Screenshots](#screenshots)
+* [Code Validation](#code-validation)
+* [References](#references)
+
+
+
 
 ## Description:
 I create a mashup application using three web services (Foursquare, Alchemy and Google Map). User can login in with his google account. The website will detect the user location and show him his current location on Google map and the closest movies theaters to him.
