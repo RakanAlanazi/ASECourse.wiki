@@ -10,7 +10,7 @@ location can be shared with friends and group.
 
 
 ##  ZenHub Tool
-I create ZenHub tool account. Then, Create a board with 6 tasks.
+I create ZenHub tool account. Then, Create a board with 8 tasks.
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-1/Documentation/board.png" width="600">
 
