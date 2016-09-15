@@ -1,6 +1,6 @@
 # Lab Assignment 1
 * [UML Class diagram](#uml-class-diagram)
-* [ZenHub Tool](#zenHub-tool)
+* [ZenHub Tool](#zenhub-tool)
 
 ## UML Class Diagram:
 I create a class diagram for Chat application. It includes 7 classes diagram. One user can create an account and add friends using their mobile number or email id.User can chat with any individual from his friends list, User can also create groups and invite his friends to join the group. In addition to that, media like images, video,
