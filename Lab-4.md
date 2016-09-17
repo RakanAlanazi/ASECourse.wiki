@@ -7,4 +7,9 @@ I create an Android App that uses OpenWeather API to get the weather of any city
 
 ## Screenshots:
 ### Login Screen
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-4/Documentation/LoginScreen2.png" width="300" height="500">
+
 ### Home Screen
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-4/Documentation/WeatherScreen.png" width="300" height="500">
