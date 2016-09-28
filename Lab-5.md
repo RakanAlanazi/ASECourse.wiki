@@ -2,13 +2,18 @@
 * [Description](#description)
 * [Screenshots](#screenshots)
 * [References](#references)
-* [Source Code](https://github.com/RakanAlanazi/ASECourse/tree/assignments/Assignment-4/Source)
+* [Source Code](https://github.com/RakanAlanazi/ASECourse/tree/assignments/Assignment-5/Source)
 
 
 ## Description:
-I create an WebApp using Ionic Framework. I used three different web services. OpenWeather API to get the weather of any city. Also I used Sqoot API to get deals that are available in any city. Finally, I Used OMDB API, which is related to my project, to get results of movies and tv shows.
+I create an WebApp using Ionic Framework. The App has Login and registration page. I used three different web services. OpenWeather API to get the weather of any city. Also I used Sqoot API to get deals that are available in any city. Finally, I Used OMDB API, which is related to my project, to get results of movies and tv shows.
 
 ## Screenshots:
+
+### Registration Screen
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/registration.png" width="300" height="500">
+
 ### Login Screen
 The username and password are Rakan otherwise, message is shown after unsuccessful login.
 
@@ -41,4 +46,5 @@ After clicking on one of the result, description will be shown.
 
 ## References:
 https://openweathermap.org/api
+
 http://www.omdbapi.com/
