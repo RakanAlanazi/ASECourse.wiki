@@ -10,8 +10,7 @@ I create an WebApp using Ionic Framework. I used three different web services. O
 
 ## Screenshots:
 ### Login Screen
-The username and password are Rakan
-message is shown after unsuccessful login.
+The username and password are Rakan otherwise, message is shown after unsuccessful login.
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/LoginFaild.png" width="300" height="500">
 
@@ -19,10 +18,27 @@ message is shown after unsuccessful login.
 ### Home Screen
 After a successfully login
 
-
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/Home.png" width="300" height="500">
 
+### Weather Screen
 
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/WeatherAPI.png" width="300" height="500">
+
+
+### Deals Screen
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/DealsApI.png" width="300" height="500">
+
+
+### Movies Screen
+List of movies and tv shows will be shown.
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/MoviesAPI.png" width="300" height="500">
+
+After clicking on one of the result, description will be shown.
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/Descrption.png" width="300" height="500">
 
 ## References:
 https://openweathermap.org/api
+http://www.omdbapi.com/
