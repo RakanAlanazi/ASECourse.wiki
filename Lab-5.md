@@ -51,6 +51,12 @@ After clicking on one of the result, description will be shown.
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/Descrption.png" width="300" height="500">
 
+## Test Case:
+After running Karma to test my cases, I got this. I try to fix it but I couldn't.
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/TestCase.png" width="700" height="500">
+
+
 ## References:
 https://openweathermap.org/api
 
