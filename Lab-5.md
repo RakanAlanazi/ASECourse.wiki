@@ -11,6 +11,7 @@ I create an WebApp using Ionic Framework. The App has Login and registration pag
 
 ## Wireframe:
 
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/LoginUI.png" width="600" height="500">
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/WeatherUI.png" width="300" height="500">
 
 
