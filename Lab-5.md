@@ -1,5 +1,6 @@
 # Lab Assignment 5
 * [Description](#description)
+* [Wireframe](#wireframe)
 * [Screenshots](#screenshots)
 * [References](#references)
 * [Source Code](https://github.com/RakanAlanazi/ASECourse/tree/assignments/Assignment-5/Source)
@@ -7,6 +8,11 @@
 
 ## Description:
 I create an WebApp using Ionic Framework. The App has Login and registration page. I used three different web services. OpenWeather API to get the weather of any city. Also I used Sqoot API to get deals that are available in any city. Finally, I Used OMDB API, which is related to my project, to get results of movies and tv shows.
+
+## Wireframe:
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/WeatherUI.png" width="300" height="500">
+
 
 ## Screenshots:
 
