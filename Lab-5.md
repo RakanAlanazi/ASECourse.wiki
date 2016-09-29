@@ -29,6 +29,8 @@ The username and password are Rakan otherwise, message is shown after unsuccessf
 ### Home Screen
 After a successfully login
 
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/Home.png"   
+width="300" height="500">
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/HomeScreen2.png" width="300" height="500">
 
 ### Weather Screen
