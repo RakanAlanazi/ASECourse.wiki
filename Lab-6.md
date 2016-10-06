@@ -25,6 +25,6 @@ Here is my picture 😄
 ### Home Screen
 After clicking on signup button, you will be redirected to the Home page/activity
 
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-6/Documentation/MyLocationWithPic.png" width="300" height="500">
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-6/Documentation/MyLocation.png" width="300" height="500">
 
 ## References:
