@@ -1,6 +1,7 @@
 # Lab Assignment 7
 * [Description](#description)
 * [Screenshots](#screenshots)
+* [YSlow](#yslow)
 * [References](#references)
 * [Source Code](https://github.com/RakanAlanazi/ASECourse/tree/assignments/Assignment-7/Source)
 
