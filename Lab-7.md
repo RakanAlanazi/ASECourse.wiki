@@ -30,37 +30,35 @@ This plugin displays and hides a splash screen during application launch
 
 ## YSlow:
 
+### Login:
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-7/Documentation/YLogin1.png"   
 width="700" height="500">
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/HomeScreen2.png" width="300" height="500">
 
-### Weather Screen
+### Home:
 
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/WeatherAPI.png" width="300" height="500">
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-7/Documentation/YHome1.png"   
+width="700" height="500">
 
+### Weather:
 
-### Deals Screen
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-7/Documentation/YWeather1.png"   
+width="700" height="500">
 
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/DealsApI.png" width="300" height="500">
+### Deals:
 
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-7/Documentation/YDeals.png"   
+width="700" height="500">
 
-### Movies Screen
-List of movies and tv shows will be shown.
+### Movies:
 
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/MoviesAPI.png" width="300" height="500">
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-7/Documentation/YMovies.png"   
+width="700" height="500">
 
-After clicking on one of the result, description will be shown.
+### Location:
 
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/Descrption.png" width="300" height="500">
-
-## Test Case:
-After running Karma to test my cases, I got this. I try to fix it but I couldn't.
-
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-5/Documentation/TestCase.png" width="700" height="500">
-
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-7/Documentation/YLocation.png"   
+width="700" height="500">
 
 ## References:
-https://openweathermap.org/api
-
-http://www.omdbapi.com/
+https://cordova.apache.org/plugins/
