@@ -1,6 +1,7 @@
 # Lab Assignment 8
 * [Description](#description)
 * [Screenshots](#screenshots)
+* [Test Cases](#testcases)
 * [References](#references)
 * [Source Code](https://github.com/RakanAlanazi/ASECourse/tree/assignments/Assignment-8/Source)
 
@@ -15,7 +16,6 @@ I Implement a web server proxy, that is related to my project, to integrate data
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-8/Documentation/Lab8_theater.png" width="900" height="300">
 
 ### The Result of MovieService
-This plugin displays and hides a splash screen during application launch
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-8/Documentation/Lab8_movie.png" width="900" height="300">
 
