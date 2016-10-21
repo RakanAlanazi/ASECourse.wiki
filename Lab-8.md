@@ -7,7 +7,7 @@
 
 
 ## Description:
-I Implement a web server proxy, that is related to my project, to integrate data from two Rest services which are foursquare API to look fo theaters around you, and OMDb API to get information about a specific movie.
+I Implement a web server proxy, that is related to my project, to integrate data from two Rest services. One service is to look fo theaters around you, and another service is to get information about a specific movie or tv show.
 
 ## Screenshots:
 
