@@ -1,13 +1,12 @@
 # Lab Assignment 9
 * [Description](#description)
 * [Screenshots](#screenshots)
-* [Test Cases](#test-cases)
 * [References](#references)
 * [Source Code](https://github.com/RakanAlanazi/ASECourse/tree/assignments/Assignment-9/Source)
 
 
 ## Description:
-I Implement a web server proxy, that is related to my project, to integrate data from two Rest services. One service is to look fo theaters around you, and another service is to get information about a specific movie or tv show.
+I used Node.js Express Framework to create a Private REST service that is Mashup of three REST services. I used Google Map API to find the user location. Based on his location (lan and log ) I used OpenWeather API to get the current weather of his city and FoureSqure API to get the nearest 3 movie theaters to him . Also I used OMDb API to show some suggestion movie to the user.
 
 ## Screenshots:
 
