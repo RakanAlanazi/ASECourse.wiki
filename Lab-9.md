@@ -6,11 +6,11 @@
 
 
 ## Description:
-I used Node.js Express Framework to create a Private REST service that is Mashup of three REST services. I used Google Map API to find the user location. Based on his location (lan and log ) I used OpenWeather API to get the current weather of his city and FoureSqure API to get the nearest 2 movie theaters to him . Also, I used OMDb API to show some suggestion movie to the user.
+I used Node.js Express Framework to create a Private REST service that is Mashup of four REST services. I used Google Map API to find the user location. Based on his location (lan and log ) I used OpenWeather API to get the current weather of his city and FoureSqure API to get the nearest 2 movie theaters to him . Also, I used OMDb API to show some suggestion movie to the user.
 
 ## Screenshots:
 
-### One page using three services
+### One page using four services
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-9/Documentation/lab9.png" width="900" height="500">
 
