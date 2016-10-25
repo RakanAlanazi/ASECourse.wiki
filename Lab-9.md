@@ -10,25 +10,9 @@ I used Node.js Express Framework to create a Private REST service that is Mashup
 
 ## Screenshots:
 
-### The Result of TheaterService
+### One Page using three services
 
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-8/Documentation/Lab8_theater.png" width="900" height="300">
-
-### The Result of MovieService
-
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-8/Documentation/Lab8_movie.png" width="900" height="300">
-
-## Test Cases:
-
-### In Case of Success:
-
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-8/Documentation/test1.png"   
-width="700" height="500">
-
-### In Case of Failure:
-
-<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-8/Documentation/test2.png"   
-width="700" height="500">
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-9/Documentation/lab9.png" width="900" height="300">
 
 ## References:
 https://www.omdbapi.com/
