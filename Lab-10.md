@@ -15,7 +15,7 @@ I Create REST services for CRUD operation in MongoDB.
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-10/Documentation/loginPage.png" width="700" height="400">
 
-### Registration Screen
+### Registration Screen (Creat Operation)
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-10/Documentation/registration.png" width="700" height="400">
 
@@ -23,7 +23,7 @@ I Create REST services for CRUD operation in MongoDB.
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-10/Documentation/db1.png" width="600" height="500">
 
-### Home Screen:
+### Home Screen: (Read Operation)
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-10/Documentation/Home.png"   
 width="600" height="300">
