@@ -1,9 +1,8 @@
 # Lab Assignment 10
 * [Description](#description)
 * [Screenshots](#screenshots)
-* [Test Cases](#test-cases)
 * [References](#references)
-* [Source Code](https://github.com/RakanAlanazi/ASECourse/tree/assignments/Assignment-8/Source)
+* [Source Code](https://github.com/RakanAlanazi/ASECourse/tree/assignments/Assignment-10/Source)
 
 
 ## Description:
@@ -49,6 +48,14 @@ Here is the database after updating the record. As you can see Malek's record is
 
 <img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-10/Documentation/dbafterDeletex.png"   
 width="700" height="500">
+
+## Deploy My Application:
+
+
+<img src="https://raw.githubusercontent.com/RakanAlanazi/ASECourse/assignments/Assignment-10/Documentation/AmazonDeploy.png"   
+width="800" height="400">
+
+the link : http://rakanapp.sdipy8wvk3.us-west-2.elasticbeanstalk.com/
 
 
 ## References:
